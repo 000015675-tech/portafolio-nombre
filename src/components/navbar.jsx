@@ -4,7 +4,7 @@ import { NavLink } from 'react-router-dom'
 
 const links = [
   { name: 'HOME', path: '/' },
-  { name: 'NOSOTROS', path: '/sobre-mi' },
+  { name: 'SOBRE MI', path: '/sobre-mi' },
   { name: 'PROYECTOS', path: '/proyectos' },
   { name: 'CONTACTO', path: '/contacto' },
 ]

@@ -45,7 +45,6 @@ function Home() {
 
 >
           {`No tiene cuerpo, pero ocupa espacio.
-            No tiene dueño, pero tiene intereses.
             No tiene rostro, pero tiene mirada.
             No tiene intención, pero tiene método.
 
