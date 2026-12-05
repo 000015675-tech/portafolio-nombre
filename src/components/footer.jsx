@@ -10,13 +10,14 @@ const links = [
 ];
 
 const socials = [
-  { icon: <GitHubIcon />, href: "https://github.com/", label: "GitHub" },
-  { icon: <EmailIcon />, href: "mailto:tu@correo.com", label: "Email" },
+  { icon: <GitHubIcon />, href: "https://github.com/000015675-tech/portafolio-nombre", label: "GitHub" },
+  { icon: <EmailIcon />, href: "http://localhost:5173/contacto", label: "Email" },
 ];
+
 
 export default function Footer() {
   return (
-    <Box
+<Box
       component="footer"
       sx={{
         bgcolor: "#0d0d0d",
@@ -26,26 +27,29 @@ export default function Footer() {
         pt: 6,
         pb: 3,
       }}
-    >
-      <Container maxWidth="lg">
+>
+
+<Container maxWidth="lg">
         <Grid container spacing={4}>
           <Grid item xs={12} md={4}>
-            <Typography
-              variant="h6"
-              sx={{ fontWeight: 700, letterSpacing: 2, textTransform: "lowercase" }}
-            >
-              <Box component="span" sx={{ color: "#e63946" }}>
-                ●
-              </Box>{" "}
-              portafolio
-            </Typography>
-            <Typography variant="body2" sx={{ mt: 1.5, color: "rgba(255,255,255,0.55)", maxWidth: 320 }}>
-              Explorando ideas, código e interfaces. Un espacio para mostrar proyectos y procesos de
-              trabajo.
-            </Typography>
-          </Grid>
 
-          <Grid item xs={6} md={4}>
+
+ <Typography
+            variant="h6"
+            sx={{ fontWeight: 700, letterSpacing: 2, textTransform: "lowercase" }}
+            >
+            Proyecto Avalon. 
+ </Typography>
+
+
+<Typography variant="body2" sx={{ mt: 1.5, color: "rgba(255,255,255,0.55)", maxWidth: 320 }}>
+             Explorando Ideas Inovadoras. 
+</Typography>
+
+
+          </Grid>                       {/* <-- Grid padre */}
+
+          <Grid item xs={6} md={4}>                               {/* <-- Grid hijo */}   
             <Typography variant="subtitle2" sx={{ color: "rgba(255,255,255,0.9)", mb: 1.5 }}>
               Navegación
             </Typography>
@@ -67,13 +71,16 @@ export default function Footer() {
             </Box>
           </Grid>
 
-          <Grid item xs={6} md={4}>
-            <Typography variant="subtitle2" sx={{ color: "rgba(255,255,255,0.9)", mb: 1.5 }}>
-              Conecta
-            </Typography>
-            <Box sx={{ display: "flex", gap: 1 }}>
+
+<Grid item xs={6} md={4}>
+        <Typography variant="subtitle2" sx={{ color: "rgba(255,255,255,0.9)", mb: 1.5 }}>
+          Conecta con la tecnologia
+        </Typography>
+
+        <Box sx={{ display: "flex", gap: 1 }}>
               {socials.map((s) => (
-                <IconButton
+
+            <IconButton
                   key={s.label}
                   component="a"
                   href={s.href}
@@ -81,30 +88,32 @@ export default function Footer() {
                   rel="noopener noreferrer"
                   aria-label={s.label}
                   sx={{
-                    color: "rgba(255,255,255,0.7)",
-                    border: "1px solid rgba(255,255,255,0.12)",
-                    "&:hover": {
-                      color: "#fff",
-                      bgcolor: "#e63946",
-                      borderColor: "#e63946",
+                  color: "rgba(255,255,255,0.7)",
+                  border: "1px solid rgba(255,255,255,0.12)",
+                  "&:hover": {
+                  color: "#fff",
+                  bgcolor: "#e63946",
+                  borderColor: "#e63946",
                     },
                   }}
                 >
                   {s.icon}
-                </IconButton>
+             </IconButton>
+
               ))}
-            </Box>
-          </Grid>
-        </Grid>
+         </Box>
+         </Grid>
 
-        <Divider sx={{ my: 4, borderColor: "rgba(255,255,255,0.08)" }} />
 
-        <Typography
+         </Grid>
+         <Divider sx={{ my: 4, borderColor: "rgba(255,255,255,0.08)" }} />
+
+         <Typography
           variant="caption"
           sx={{ display: "block", textAlign: "center", color: "rgba(255,255,255,0.4)" }}
         >
 
-          © {new Date().getFullYear()} portafolio. Todos los derechos reservados.
+           {new Date().getFullYear()} portafolio. Todos los derechos reservados.
         </Typography>
       </Container>
     </Box>

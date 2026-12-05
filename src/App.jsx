@@ -2,6 +2,7 @@
 import { Routes, Route } from 'react-router-dom'
 
 import Navbar from './components/navbar'
+import Footer from './components/footer'
 
 import Home from './pages/home'
 import SobreMi from './pages/sobreMi'
@@ -19,6 +20,8 @@ function App() {
         <Route path="/proyectos" element={<Proyectos />} />
         <Route path="/contacto" element={<Contacto />} />
       </Routes>
+
+      <Footer />
     </>
   )
 }
